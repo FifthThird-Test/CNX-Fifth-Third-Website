@@ -111,7 +111,8 @@ footer{background:#003DA5;color:white;text-align:center;padding:20px;margin-top:
 <table>
 <tr><th>Team</th><th>Scheduled</th><th>Present</th><th>Late</th><th>Adherence</th></tr>
 <tr><td>Collections</td><td>120</td><td>116</td><td>4</td><td>98%</td></tr>
-<tr><td>Recovery</td><td>85</td><td>82</td><td>3</td><td>97%</td></tr>
+<tr><td>Fraud</td><td>85</td><td>82</td><td>3</td><td>97%</td></tr>
+<tr><td>Check Intake</td><td>85</td><td>82</td><td>3</td><td>97%</td></tr>
 <tr><td>Support</td><td>40</td><td>39</td><td>1</td><td>99%</td></tr>
 </table>
 </section>
@@ -119,9 +120,10 @@ footer{background:#003DA5;color:white;text-align:center;padding:20px;margin-top:
 <h2 style="margin-bottom:15px;color:#003DA5;">Yesterday's Staffing Summary</h2>
 <table>
 <tr><th>Team</th><th>Scheduled</th><th>Present</th><th>Late</th><th>Adherence</th></tr>
-<tr><td>Collections</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr><td>Recovery</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr><td>Support</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Collections</td><td>120</td><td>116</td><td>4</td><td>98%</td></tr>
+<tr><td>Fraud</td><td>85</td><td>82</td><td>3</td><td>97%</td></tr>
+<tr><td>Check Intake</td><td>85</td><td>82</td><td>3</td><td>97%</td></tr>
+<tr><td>Support</td><td>40</td><td>39</td><td>1</td><td>99%</td></tr>
 </table>
 </section>
 </div>
@@ -138,12 +140,12 @@ footer{background:#003DA5;color:white;text-align:center;padding:20px;margin-top:
 <footer>CNX Fifth Third Operations Portal © 2026</footer>
 <script>
 // Replace dashes below with actual previous-day metrics for each LOB.
-// Order: Agents Online, Occupancy, AHT, Conformance, SLA, Absenteeism.
+// Order: Agents Online, Occupancy, AHT, Conformance, SLA, Quality Score, Absenteeism.
 const performanceData = [
- {lob:'Customer Solutions',values:['—','—','—','—','—','—']},
- {lob:'Skip Tracing',values:['—','—','—','—','—','—']},
- {lob:'Fraud Operations',values:['—','—','—','—','—','—']},
- {lob:'Check Dispute Intake',values:['—','—','—','—','—','—']}
+ {lob:'Customer Solutions',values:[57,68%,498,96%,95%,85%,5%]},
+ {lob:'Skip Tracing',values:[2,59%,549,97%,94%,81%,0%]},
+ {lob:'Fraud Operations',values:[41,72%,678,78%,65%,94%,9%]},
+ {lob:'Check Dispute Intake',values:[14,56%,465,96%,98%,96%,0%]}
 ];
 const metricLabels=['Agents Online','Occupancy','AHT','Conformance','SLA','Absenteeism'];
 const target=document.getElementById('lob-rows');
