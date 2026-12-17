@@ -73,6 +73,57 @@ footer{background:#003DA5;color:white;text-align:center;padding:20px;margin-top:
 @media(max-width:1100px){.dashboard{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:900px){.main-grid{grid-template-columns:1fr}.hero h1{font-size:38px}.search-box{display:none}}
 @media(max-width:600px){.dashboard{grid-template-columns:repeat(2,minmax(0,1fr))}.top-header{flex-wrap:wrap;gap:12px}.hero{padding:35px 22px}.hero p{font-size:18px}.card{padding:16px 12px}.card h1{font-size:26px}}
+/* COMPACT KPI CARDS */
+
+.lob-block {
+    margin: 12px 20px 18px;
+}
+
+.lob-block h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.dashboard {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.dashboard .card {
+    padding: 12px;
+    min-height: 90px;
+    border-radius: 8px;
+}
+
+.dashboard .card h3 {
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.dashboard .card h1 {
+    font-size: 27px;
+}
+
+.performance-heading {
+    padding: 15px 20px;
+    margin: 15px 20px 0;
+}
+
+.performance-heading h2 {
+    font-size: 19px;
+}
+
+@media (max-width: 1100px) {
+    .dashboard {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
 </style>
 </head>
 <body>
